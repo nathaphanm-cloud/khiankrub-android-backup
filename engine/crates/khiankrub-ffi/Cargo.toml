@@ -1,0 +1,33 @@
+[package]
+name = "khiankrub-ffi"
+version = "0.1.0"
+edition = "2024"
+license = "Apache-2.0"
+description = "UniFFI Android bridge for KhianKrub (wordcraft-engine + wordcraft-render)"
+publish = false
+
+[lib]
+name = "khiankrub_ffi"
+crate-type = ["cdylib", "rlib"]
+
+[[bin]]
+name = "uniffi-bindgen"
+path = "src/bin/uniffi_bindgen.rs"
+required-features = ["cli"]
+
+[features]
+default = []
+cli = ["uniffi/cli"]
+
+[dependencies]
+wordcraft-doc = { workspace = true }
+wordcraft-engine = { workspace = true }
+wordcraft-fonts = { workspace = true }
+wordcraft-geom = { workspace = true }
+wordcraft-layout = { workspace = true }
+wordcraft-render = { workspace = true }
+serde_json = { workspace = true }
+log = { workspace = true }
+uniffi = "0.33"
+
+[lints]

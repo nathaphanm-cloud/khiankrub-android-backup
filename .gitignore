@@ -1,0 +1,33 @@
+# Rust build outputs
+engine/target/
+
+# Android / Gradle build outputs & local config
+android/.gradle/
+android/.kotlin/
+android/build/
+android/app/build/
+android/app/.cxx/
+android/local.properties
+android/app/src/main/jniLibs/
+
+# Staged release APKs & checksums (upload these to GitHub Releases instead of Git)
+dist/
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Signing keys & secrets
+*.keystore
+*.jks
+*.p12
+*.pem
+.env
+.env.*
+
+# IDE & OS metadata
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db

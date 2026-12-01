@@ -1,0 +1,33 @@
+KhianKrub for Android (เขียนครับ สำหรับ Android)
+Copyright 2026 KhianKrub Android Contributors
+
+This project's original Android application code (Kotlin / Jetpack Compose) and Rust UniFFI bridge
+are licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Core Engine & Upstream Attribution
+----------------------------------
+The document engine (`engine/`), layout, OOXML/DOC/formats, proofing, PDF export, and CPU renderer
+originate from KhianKrub (https://github.com/chanonss/khiankrub and https://github.com/chanonss/kruboffice-desktop)
+by Chanon Sarasuk, which is a fork of WordCraft (https://github.com/storytold/wordcraft) by the ArtCraft team,
+licensed under `MIT OR Apache-2.0`. See `engine/NOTICE` and `engine/ATTRIBUTION.md` for complete upstream
+and Rust crate attributions.
+
+Bundled Fonts (`android/app/src/main/assets/fonts/`)
+----------------------------------------------------
+1. Google Fonts (SIL Open Font License 1.1; see `licenses/fonts/OFL-*.txt` and `licenses/fonts/LICENSE-*.txt`):
+   - Sarabun (The Sarabun Project Authors)
+   - Prompt (Cadson Demak)
+   - Kanit (The Kanit Project Authors)
+   - IBM Plex Sans Thai (IBM Corp.)
+   - Noto Sans Thai & Noto Serif Thai (The Noto Project Authors)
+   - Carlito (The Carlito Project Authors)
+   - Caladea (The Caladea Project Authors)
+   - Arimo (The Arimo Project Authors)
+   - Tinos (The Tinos Project Authors)
+   - Cousine (The Cousine Project Authors)
+
+2. TH Sarabun New (version 1.35):
+   - Copyright (c) 2010-2011 Software Industry Promotion Agency (SIPA). Created by Suppakit CHALERMLARP.
+   - Distributed as separate, unmodified font data files under GNU General Public License version 2 or later
+     with the Embedded Document-Font Exception (see `licenses/fonts/LICENSE-THSarabunNew.txt` and `licenses/fonts/GPL-2.0.txt`).
+   - Source: https://www.f0nt.com/release/th-sarabun-new/
